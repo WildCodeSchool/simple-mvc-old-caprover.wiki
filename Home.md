@@ -1,4 +1,4 @@
-Prerequisites
+# Repository configuration
 
 Use this template repository to a new Github repository in WildCodeSchool organization following this exemple : <campus>-<langage>-<YYMM>-<type>-<name> as bordeaux-php-1903-project2-servyy
 Configure you repository - Settings options
@@ -9,7 +9,7 @@ Configure you repository - Settings options
 
     You can watch this very tiny short video : (Loom : verrouillage branches GitHub)[https://www.loom.com/share/ad0c641d0b9447be9e40fa38a499953b]
 
-CI/CD
+# CI/CD
 
     If you want to automatically deploy your master branch, you should have a caprover app already created. (https://captain.phprover.wilders.dev)
     In the Github repository, Settings > Secrets, add 2 secrets:
