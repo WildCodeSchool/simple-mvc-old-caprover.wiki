@@ -16,8 +16,8 @@ Use this template repository to a new Github repository in WildCodeSchool organi
 1. If you want to automatically deploy your master branch, you should have a caprover app already created. (https://captain.phprover.wilders.dev)
 2. In the Github repository, Settings > Secrets, add 2 secrets:
 
-CAPROVER_APP_NAME  : with the name of your app on WCS caprover
-CAPROVER_PASSWORD : whit the password of WCS caprover
+- `CAPROVER_APP_NAME`  : with the name of your app on WCS caprover
+- `CAPROVER_PASSWORD` : whit the password of WCS caprover
 
 [IMAGE]
 
