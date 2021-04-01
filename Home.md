@@ -17,7 +17,7 @@ Use this template repository to a new Github repository in WildCodeSchool organi
 2. In the Github repository, Settings > Secrets, add 2 secrets:
 
 - `CAPROVER_APP_NAME`  : with the name of your app on WCS caprover
-- `CAPROVER_PASSWORD` : whit the password of WCS caprover
+- `CAPROVER_PASSWORD` : with the password of WCS caprover
 
 [IMAGE]
 
