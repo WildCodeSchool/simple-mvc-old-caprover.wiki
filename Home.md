@@ -19,6 +19,6 @@ Use this template repository to a new Github repository in WildCodeSchool organi
 - `CAPROVER_APP_NAME`  : with the name of your app on WCS caprover
 - `CAPROVER_PASSWORD` : with the password of WCS caprover
 
-And that's all ! A Github action workflow is already confiturated, it will deploy on each update of master branch !
+And that's all ! A Github action workflow is already configurated, it will deploy on each update of master branch !
 
 (you still have to manage the database updates manually)
