@@ -21,4 +21,19 @@ Use this template repository to a new Github repository in WildCodeSchool organi
 
 And that's all ! A Github action workflow is already configurated, it will deploy on each update of master branch !
 
+
+### Deploy
+
+#### CapRover
+
+Remember to set the following environment variables in the App Configs (on CapRover)
+* `ENV `: `prod`
+* `DB_USER` : with the corresponding values
+* `DB_NAME`: with the corresponding values
+* `DB_HOST`: with the corresponding values
+* `DB_PASSWORD`: with the corresponding values
+
+
+
+
 (you still have to manage the database updates manually)
