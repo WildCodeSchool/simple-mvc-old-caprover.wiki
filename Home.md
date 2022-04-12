@@ -9,7 +9,7 @@ Use this template repository to a new Github repository in WildCodeSchool organi
 2. Disallow both on 'dev' and 'master' branches your students writing credentials.
 3. Disallow merge available while one approbation is not submitted on PR.
 
-> You can watch this very tiny short video : (Loom : verrouillage branches GitHub)[https://www.loom.com/share/ad0c641d0b9447be9e40fa38a499953b]
+> You can watch this very tiny short video : [Verrouillage branches GitHub](https://www.loom.com/share/ad0c641d0b9447be9e40fa38a499953b)
 
 ### CI/CD
 
