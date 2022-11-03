@@ -27,7 +27,6 @@ And that's all ! A Github action workflow is already configurated, it will deplo
 #### CapRover
 
 Remember to set the following environment variables in the App Configs (on CapRover)
-* `ENV `: `prod`
 * `DB_USER` : with the corresponding values
 * `DB_NAME`: with the corresponding values
 * `DB_HOST`: with the corresponding values
